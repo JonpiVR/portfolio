@@ -94,8 +94,9 @@
       <a href="#top" data-hover>J.H.</a>
       <nav class="flex gap-5 sm:gap-8">
         <a href="#about" data-hover>About</a>
-        <a href="#journey" data-hover>Journey</a>
+        <a href="#journey" data-hover class="hidden sm:inline">Journey</a>
         <a href="#work" data-hover class="hidden sm:inline">Work</a>
+        <a href="#flatmate" data-hover>Flatmate</a>
         <a href="#research" data-hover>Research</a>
         <a href="#contact" data-hover>Contact</a>
       </nav>
@@ -352,6 +353,55 @@
             <div class="bg-volt p-5"><p class="font-semibold">SEO &amp; JSON-LD</p><p class="text-sm opacity-80 mt-1">Product, recipe &amp; FAQ rich results</p></div>
             <div class="bg-volt p-5"><p class="font-semibold">GA4 + Consent Mode v2</p><p class="text-sm opacity-80 mt-1">Privacy-friendly analytics</p></div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLATMATE (final project, poster + demo) -->
+    <section id="flatmate" class="bg-ink text-bone py-24 sm:py-32 scroll-mt-16">
+      <div class="wrap">
+        <div class="flex items-end justify-between gap-6 flex-wrap">
+          <div>
+            <p class="label text-lilac mb-4">Final project · Team 08 · Chang Gung University · Fall 2026</p>
+            <h2 class="font-display uppercase text-6xl sm:text-8xl leading-none">Flatmate <span class="font-tc font-black text-lilac">室友</span></h2>
+          </div>
+          <p class="label opacity-60">Poster &amp; live demo</p>
+        </div>
+
+        <div class="mt-14 grid lg:grid-cols-[1fr_1.1fr] gap-12 items-start">
+          <div>
+            <p class="text-xl leading-relaxed max-w-[52ch]">
+              A bilingual (中文 / English) flatshare platform for Taipei. Newcomers find rooms in Chinese Facebook groups and on PTT,
+              know nothing about the people they would live with and are often asked for a deposit before any viewing.
+              Flatmate matches seekers with compatible households and uses generative AI to explain matches and to catch rental scams.
+            </p>
+            <div class="mt-10 flex flex-wrap gap-3">
+              <a href="https://flatmate.46-250-252-8.sslip.io" target="_blank" rel="noopener" data-hover class="rounded-full bg-lilac text-ink px-7 py-4 font-semibold hover:bg-bone transition-colors">Open live demo ↗</a>
+              <a href="assets/flatmate/Team08_Poster.pdf" target="_blank" rel="noopener" data-hover class="rounded-full border border-bone/30 px-7 py-4 hover:bg-bone hover:text-ink transition-colors">Poster (PDF, A1) ↗</a>
+            </div>
+
+            <dl class="mt-12 grid gap-0">
+              <div class="grid grid-cols-[130px_1fr] gap-4 py-4 border-b border-bone/15"><dt class="label opacity-60 pt-1">AI picks</dt><dd class="leading-relaxed">A transparent lifestyle score ranks rooms; the LLM explains the best three and writes a viewing question and a first message.</dd></div>
+              <div class="grid grid-cols-[130px_1fr] gap-4 py-4 border-b border-bone/15"><dt class="label opacity-60 pt-1">Trust check</dt><dd class="leading-relaxed">Rules plus LLM review of every new listing, photo reuse detection and a chat guard; risky listings are paused for moderators.</dd></div>
+              <div class="grid grid-cols-[130px_1fr] gap-4 py-4 border-b border-bone/15"><dt class="label opacity-60 pt-1">Agents</dt><dd class="leading-relaxed">An outreach agent that asks the household questions for you, a lease explainer for Chinese contracts and explorer agents that read real PTT posts.</dd></div>
+              <div class="grid grid-cols-[130px_1fr] gap-4 py-4 border-b border-bone/15"><dt class="label opacity-60 pt-1">My part</dt><dd class="leading-relaxed">Concept and project plan, the core platform (profiles, listings, search, chat, moderation), the compatibility score and AI picks, server and deployment, the assistant's guard rails, presentation and poster.</dd></div>
+              <div class="grid grid-cols-[130px_1fr] gap-4 py-4 border-b border-bone/15"><dt class="label opacity-60 pt-1">Team</dt><dd class="leading-relaxed">Jona Hallbaur, Alexander Alfaro, Soham Gupta</dd></div>
+              <div class="grid grid-cols-[130px_1fr] gap-4 py-4 border-b border-bone/15"><dt class="label opacity-60 pt-1">Stack</dt><dd class="leading-relaxed">Next.js 15 · React 19 · PostgreSQL · Prisma · LLM (JSON mode, vision) · face-api.js · Docker</dd></div>
+            </dl>
+          </div>
+
+          <a href="assets/flatmate/Team08_Poster.pdf" target="_blank" rel="noopener" data-hover class="block rounded-md overflow-hidden bg-white">
+            <img src="assets/flatmate/poster-preview.jpg" alt="Flatmate poster, Team 08" loading="lazy" class="w-full h-auto" />
+          </a>
+        </div>
+
+        <p class="label opacity-60 mt-24">Demo screens</p>
+        <div class="mt-6 grid grid-cols-2 md:grid-cols-5 gap-4">
+          <figure><img src="assets/flatmate/match.png" alt="AI picks" loading="lazy" class="w-full aspect-[9/16] object-cover object-top rounded-md bg-white" /><figcaption class="label opacity-70 mt-3">AI picks</figcaption></figure>
+          <figure><img src="assets/flatmate/check.png" alt="Scam check" loading="lazy" class="w-full aspect-[9/16] object-cover object-top rounded-md bg-white" /><figcaption class="label opacity-70 mt-3">Scam check</figcaption></figure>
+          <figure><img src="assets/flatmate/agent_chat.png" alt="Outreach agent" loading="lazy" class="w-full aspect-[9/16] object-cover object-top rounded-md bg-white" /><figcaption class="label opacity-70 mt-3">Outreach agent</figcaption></figure>
+          <figure><img src="assets/flatmate/lease_clauses.png" alt="Lease explainer" loading="lazy" class="w-full aspect-[9/16] object-cover object-top rounded-md bg-white" /><figcaption class="label opacity-70 mt-3">Lease explainer</figcaption></figure>
+          <figure><img src="assets/flatmate/assistant.png" alt="Assistant" loading="lazy" class="w-full aspect-[9/16] object-cover object-top rounded-md bg-white" /><figcaption class="label opacity-70 mt-3">Assistant</figcaption></figure>
         </div>
       </div>
     </section>
